@@ -22,7 +22,8 @@
     walimaTime:        "Afterwards",            // Reception afterwards
     venue:             "Kottukadu Muslim Jamaath",
     venueAddress:      "Reception afterwards at Aamees Paradise",
-    mapsURL:           "https://maps.google.com/?q=Kottukadu+Muslim+Jamaath",
+    // mapsURL:           "https://maps.google.com/?q=Kottukadu+Muslim+Jamaath",
+    mapsURL:           "https://www.bing.com/maps?q=Aamees+Paradise",
     whatsappNumber:    "919656049460",          // Added 91 (India country code)
     whatsappMsg:       "Assalamu Alaikum! I would like to confirm my attendance at the Nikah of Suhail & Ayisha. JazakAllahu Khairan! (Alternate Contact: 9496443751)",
     // musicURL:          "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
@@ -827,7 +828,7 @@ footer .footer-gold { color: var(--gold); }
 <!-- ═══════════════════════════════════════════════════════════
      GALLERY SLIDER
 ═══════════════════════════════════════════════════════════════ -->
-<section id="gallery-section">
+<!-- <section id="gallery-section">
   <div class="gallery-header">
     <div class="section-tag reveal">— Moments —</div>
     <h2 class="section-title reveal reveal-delay-1">Our Story</h2>
@@ -839,7 +840,7 @@ footer .footer-gold { color: var(--gold); }
     <button class="slider-btn next" onclick="slideMove(1)">&#8594;</button>
   </div>
   <div class="slider-dots" id="slider-dots"></div>
-</section>
+</section> -->
 
 <!-- ═══════════════════════════════════════════════════════════
      COUNTDOWN
@@ -944,30 +945,30 @@ document.getElementById('rsvp-wa-btn').href = waURL;
 document.getElementById('float-wa').href    = waURL;
 
 /* ── Gallery Slider ────────────────────────────────────── */
-const captions = ['Our Engagement','A Joyful Memory','Together Always','Our Journey','New Chapter'];
-const track = document.getElementById('slider-track');
-const dotsEl = document.getElementById('slider-dots');
-let currentSlide = 0;
+// const captions = ['Our Engagement','A Joyful Memory','Together Always','Our Journey','New Chapter'];
+// const track = document.getElementById('slider-track');
+// const dotsEl = document.getElementById('slider-dots');
+// let currentSlide = 0;
 
-WED.galleryImages.forEach((src, i) => {
-  const slide = document.createElement('div');
-  slide.className = 'slide';
-  slide.innerHTML = `<img src="${src}" alt="Wedding photo ${i+1}" loading="lazy"><div class="slide-caption">${captions[i] || 'Our Memory'}</div>`;
-  track.appendChild(slide);
+// WED.galleryImages.forEach((src, i) => {
+//   const slide = document.createElement('div');
+//   slide.className = 'slide';
+//   slide.innerHTML = `<img src="${src}" alt="Wedding photo ${i+1}" loading="lazy"><div class="slide-caption">${captions[i] || 'Our Memory'}</div>`;
+//   track.appendChild(slide);
 
-  const dot = document.createElement('div');
-  dot.className = 'dot' + (i === 0 ? ' active' : '');
-  dot.onclick = () => goToSlide(i);
-  dotsEl.appendChild(dot);
-});
+//   const dot = document.createElement('div');
+//   dot.className = 'dot' + (i === 0 ? ' active' : '');
+//   dot.onclick = () => goToSlide(i);
+//   dotsEl.appendChild(dot);
+// });
 
-function goToSlide(n) {
-  currentSlide = (n + WED.galleryImages.length) % WED.galleryImages.length;
-  track.style.transform = `translateX(-${currentSlide * 100}%)`;
-  document.querySelectorAll('.dot').forEach((d,i) => d.classList.toggle('active', i === currentSlide));
-}
-function slideMove(dir) { goToSlide(currentSlide + dir); }
-setInterval(() => slideMove(1), 4500);
+// function goToSlide(n) {
+//   currentSlide = (n + WED.galleryImages.length) % WED.galleryImages.length;
+//   track.style.transform = `translateX(-${currentSlide * 100}%)`;
+//   document.querySelectorAll('.dot').forEach((d,i) => d.classList.toggle('active', i === currentSlide));
+// }
+// function slideMove(dir) { goToSlide(currentSlide + dir); }
+// setInterval(() => slideMove(1), 4500);
 
 /* ── Countdown Timer ───────────────────────────────────── */
 const target = new Date(WED.weddingDate).getTime();
